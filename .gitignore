@@ -1,0 +1,25 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large files)
+powerline_anomaly_sonifier/data/raw/*.txt
+powerline_anomaly_sonifier/data/raw/*.zip
+powerline_anomaly_sonifier/data/processed/
+
+# Models (generated artifacts)
+powerline_anomaly_sonifier/models/
+
+# OS
+.DS_Store

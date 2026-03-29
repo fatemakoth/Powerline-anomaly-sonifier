@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+scipy
+statsmodels
+streamlit
+pyarrow
+joblib
+soundfile
+librosa
