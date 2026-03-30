@@ -10,3 +10,5 @@ pyarrow
 joblib
 soundfile
 librosa
+pdfplumber
+pytesseract
